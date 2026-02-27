@@ -1,0 +1,8 @@
+{
+  "name": "CineGenius - AI Storyboard & Video Studio",
+  "description": "Platform kreatif bertenaga AI untuk membangun alur cerita, desain karakter, latar belakang, dan pembuatan video sinematik menggunakan Gemini dan Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
